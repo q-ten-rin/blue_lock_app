@@ -1,0 +1,66 @@
+<%= form_with url: diagnose_path, method: :post, data: { turbo: false } do |f| %>
+
+    <p>Q1: 休日の過ごし方は？</p>
+    <label>
+      <%= f.radio_button :q1, "A" %>
+      気分で動く
+    </label><br>
+    <label>
+      <%= f.radio_button :q1, "B" %>
+      スケジュールを決めてから動く
+    </label><br><br>
+  
+    <p>Q2:「これが正しい」と言われた時の反応は？</p>
+    <label>
+      <%= f.radio_button :q2, "A" %>
+      自分で確かめないと気が済まない
+    </label><br>
+    <label>
+      <%= f.radio_button :q2, "B" %>
+      まずは従う
+    </label><br><br>
+  
+    <p>Q3: 仕事をする上で大切なのは？</p>
+    <label>
+      <%= f.radio_button :q3, "A" %>
+      自分が楽しいかどうか
+    </label><br>
+    <label>
+      <%= f.radio_button :q3, "B" %>
+      名誉や地位
+    </label><br><br>
+  
+    <p>Q4: SNSの使い方は？</p>
+    <label>
+      <%= f.radio_button :q4, "A" %>
+      たくさん投稿する
+    </label><br>
+    <label>
+      <%= f.radio_button :q4, "B" %>
+      他の人の投稿を見るほうが多い
+    </label><br><br>
+  
+    <p>Q5: 外食するお店を決める時どうする？</p>
+    <label>
+      <%= f.radio_button :q5, "A" %>
+      今自分が食べたいものを言う
+    </label><br>
+    <label>
+      <%= f.radio_button :q5, "B" %>
+      他の人の意見を聞きながら決める
+    </label><br><br>
+  
+    <p>Q6: 好きなゲームは？</p>
+    <label>
+      <%= f.radio_button :q6, "A" %>
+      アクションゲーム
+    </label><br>
+    <label>
+      <%= f.radio_button :q6, "B" %>
+      パズルゲーム
+    </label><br><br>
+  
+    <%= f.submit "診断する" %>
+  
+  <% end %>
+  
